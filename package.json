@@ -41,5 +41,8 @@
     "test:e2e:ci": "cross-env NODE_ENV=test playwright test",
     "verify:all": "npm run typecheck && npm run build && npm run verify:frontend && npm run test && npm run test:dev && npm run test:e2e:ci && npm run audit:high",
     "test:all": "npm run verify:all"
+  },
+  "overrides": {
+    "ws": "8.23.0"
   }
 }
