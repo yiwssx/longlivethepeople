@@ -16,7 +16,7 @@
     "mongodb-memory-server@11.4.0": true
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "concurrently": "^10.0.7",
     "cross-env": "^10.1.0",
     "mongodb-memory-server": "^11.4.0",
