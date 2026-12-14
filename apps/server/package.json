@@ -13,7 +13,7 @@
     "cors": "^2.8.6",
     "express": "^5.3.0",
     "helmet": "^8.3.0",
-    "mongoose": "^9.13.1",
+    "mongoose": "^9.13.4",
     "serve-favicon": "^2.5.1",
     "socket.io": "^4.8.4"
   },
@@ -21,7 +21,7 @@
     "@types/compression": "^1.8.0",
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.0",
-    "@types/node": "^24.19.4",
+    "@types/node": "^24.19.5",
     "@types/serve-favicon": "^2.5.0",
     "typescript": "^7.0.2"
   },
