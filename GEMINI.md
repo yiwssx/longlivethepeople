@@ -1,5 +1,7 @@
 # GEMINI.md
 
+Follow the [shared work-tracking guidance](AGENTS.md#work-tracking) in `AGENTS.md`.
+
 ## Web application directives
 
 - The React/Vite frontend lives in `apps/web`.
