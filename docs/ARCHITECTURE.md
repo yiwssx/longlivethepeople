@@ -2,7 +2,7 @@
 
 ## Status
 
-This repository is an archived university-era project that has been deliberately modernized without changing its original purpose. The original implementation used EJS and vanilla JavaScript because the project was time-constrained, although React was the intended frontend direction. The restoration now completes that frontend direction and reorganizes the server into explicit feature and infrastructure boundaries while preserving the Express, MongoDB, and Socket.IO runtime model.
+This repository maintains a historical university-era application that has been deliberately modernized without changing its original purpose. The original implementation used EJS and vanilla JavaScript because the project was time-constrained, although React was the intended frontend direction. The restoration now completes that frontend direction and reorganizes the server into explicit feature and infrastructure boundaries while preserving the Express, MongoDB, and Socket.IO runtime model.
 
 It remains a **modular monolith**. Splitting this archive into microservices, adding a queue, or requiring Redis/Kubernetes would increase operational complexity without proportional value.
 

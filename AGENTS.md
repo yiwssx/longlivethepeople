@@ -2,7 +2,11 @@
 
 ## Repository architecture
 
-This repository is an archived application maintained as a small modular monolith. Prefer clear ownership and low complexity over framework-heavy abstractions.
+This repository maintains a historical university-era application as a small modular monolith. Prefer clear ownership and low complexity over framework-heavy abstractions.
+
+## Work tracking
+
+Use GitHub Issues as the single source of truth for outstanding work, acceptance criteria, progress, and verified completion. Link relevant PRs and evidence to the issue. Do not maintain parallel Markdown trackers or create placeholder issues when no work exists. Keep technical and historical documentation in the repository; report vulnerabilities privately under the applicable security policy.
 
 ## Server directives
 
