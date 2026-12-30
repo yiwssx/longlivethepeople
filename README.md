@@ -22,7 +22,18 @@ The application remains a small modular monolith with two npm workspaces:
 - the browser periodically refreshes the newest page to heal missed realtime events.
 - opaque cursor pagination loads older history incrementally.
 
-See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for design rationale and [`docs/OPERATIONS.md`](docs/OPERATIONS.md) for deployment, backup, moderation, and recovery guidance.
+## Documentation map
+
+The application is preserved for historical purposes; the repository is still maintained. The documentation below defines stable technical responsibilities, not a mutable project-status board.
+
+| Purpose | Canonical reference |
+| --- | --- |
+| Architecture, data, realtime and security boundaries | [Architecture](docs/ARCHITECTURE.md) |
+| Local setup, tooling and verification | [Development](docs/DEVELOPMENT.md) |
+| Deployment, moderation, health, backup and recovery | [Operations](docs/OPERATIONS.md) |
+| Outstanding work and release acceptance | [GitHub Issues](https://github.com/yiwssx/longlivethepeople/issues) |
+
+Use Issues for current task scope and evidence; do not duplicate mutable progress in Markdown.
 
 ## Requirements
 
@@ -217,6 +228,7 @@ tests/
 
 docs/
 ├── ARCHITECTURE.md
+├── DEVELOPMENT.md
 └── OPERATIONS.md
 
 scripts/
